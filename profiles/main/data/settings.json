@@ -280,7 +280,7 @@
     "**/.forgejo/workflows/*.yaml",
   ],
   // color themes
-  "workbench.colorTheme": "Aura Dark",
+  "workbench.colorTheme": "Tokyo Night",
   // color override for git diff (too light with comments)
   "workbench.colorCustomizations": {
     // highlights

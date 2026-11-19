@@ -52,6 +52,8 @@ enabled:
     uuid: 1cac7443-911e-48b9-8341-49f3880c288a
   - id: esbenp.prettier-vscode
     uuid: 96fa4707-6983-4489-b7c5-d5ffdfdcce90
+  - id: eternal.tokyo-night-horizon
+    uuid: 52c4887c-ee1f-4cc4-ad98-c9836bb1d88d
   - id: exiasr.hadolint
     uuid: c0f361c5-4179-43c5-9cb5-c4eba77388b4
   - id: formulahendry.auto-rename-tag
