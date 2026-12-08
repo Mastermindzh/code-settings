@@ -62,12 +62,7 @@
     "download": "0 9 * * *", // at 9AM, every day
     "upload": "0 16 * * *", // at 5PM, every day
   },
-  "syncSettings.resources": [
-    "extensions",
-    "keybindings",
-    "settings",
-    "snippets",
-  ],
+  "syncSettings.resources": ["extensions", "keybindings", "settings", "snippets"],
   // git
   "git.enableSmartCommit": true,
   "git.autofetch": true,
@@ -270,6 +265,7 @@
     "https://github.com/mastermindzh/tidal-hifi": true,
     "https://github.com/mastermindzh": true,
     "https://docs.rs": true,
+    "https://github.com/mastermindzh/tidal-hifi/pull/1034": true,
   },
   "yaml.disableSchemaDetection": [
     "**/.github/workflows/*.yml",
@@ -311,6 +307,6 @@
   "chat.viewSessions.orientation": "stacked",
   "editor.defaultFormatter": "oxc.oxc-vscode",
   "[json]": {
-    "editor.defaultFormatter": "vscode.json-language-features"
+    "editor.defaultFormatter": "vscode.json-language-features",
   },
 }
