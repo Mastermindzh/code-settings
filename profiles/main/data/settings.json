@@ -276,7 +276,7 @@
     "**/.forgejo/workflows/*.yaml",
   ],
   // color themes
-  "workbench.colorTheme": "Aura Soft Dark (Soft Text)",
+  "workbench.colorTheme": "Aura Soft Dark",
   // color override for git diff (too light with comments)
   "workbench.colorCustomizations": {
     // highlights
