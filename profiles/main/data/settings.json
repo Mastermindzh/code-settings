@@ -62,12 +62,7 @@
     "download": "0 9 * * *", // at 9AM, every day
     "upload": "0 16 * * *", // at 5PM, every day
   },
-  "syncSettings.resources": [
-    "extensions",
-    "keybindings",
-    "settings",
-    "snippets",
-  ],
+  "syncSettings.resources": ["extensions", "keybindings", "settings", "snippets"],
   // git
   "git.enableSmartCommit": true,
   "git.autofetch": true,
@@ -92,29 +87,11 @@
   "js/ts.updateImportsOnFileMove.enabled": "always",
   "js/ts.preferences.importModuleSpecifier": "relative",
   // prettier
-  "[json]": {
-    "editor.defaultFormatter": "vscode.json-language-features",
-  },
-  "[jsonc]": {
-    "editor.defaultFormatter": "esbenp.prettier-vscode",
-  },
-  "[typescript]": {
-    "editor.defaultFormatter": "esbenp.prettier-vscode",
-  },
   "[html]": {
     "editor.defaultFormatter": "vscode.html-language-features",
   },
-  "[scss]": {
-    "editor.defaultFormatter": "esbenp.prettier-vscode",
-  },
-  "[javascript]": {
-    "editor.defaultFormatter": "esbenp.prettier-vscode",
-  },
   "[csharp]": {
     "editor.defaultFormatter": "ms-dotnettools.csharp",
-  },
-  "[yaml]": {
-    "editor.defaultFormatter": "esbenp.prettier-vscode",
   },
   "hadolint.hadolintPath": "/usr/bin/hadolint",
   // spelling
@@ -181,9 +158,6 @@
     "editor.defaultFormatter": "vscode.typescript-language-features",
   },
   "editor.suggestSelection": "first",
-  "[typescriptreact]": {
-    "editor.defaultFormatter": "esbenp.prettier-vscode",
-  },
   "diffEditor.maxComputationTime": 0,
   "redhat.telemetry.enabled": false,
   "emmet.optimizeStylesheetParsing": false,
@@ -290,6 +264,8 @@
     "https://github.com/mastermindzh/tidal-hifi/pull": true,
     "https://github.com/mastermindzh/tidal-hifi": true,
     "https://github.com/mastermindzh": true,
+    "https://docs.rs": true,
+    "https://github.com/mastermindzh/tidal-hifi/pull/1034": true,
   },
   "yaml.disableSchemaDetection": [
     "**/.github/workflows/*.yml",
@@ -300,7 +276,7 @@
     "**/.forgejo/workflows/*.yaml",
   ],
   // color themes
-  "workbench.colorTheme": "Aura Dark",
+  "workbench.colorTheme": "Aura Soft Dark",
   // color override for git diff (too light with comments)
   "workbench.colorCustomizations": {
     // highlights
@@ -325,8 +301,12 @@
     "editorGutter.addedBackground": "#4CAF50",
     "editorGutter.deletedBackground": "#F44336",
   },
-  "chat.viewSessions.orientation": "stacked",
   "[css]": {
     "editor.defaultFormatter": "esbenp.prettier-vscode",
+  },
+  "chat.viewSessions.orientation": "stacked",
+  "editor.defaultFormatter": "oxc.oxc-vscode",
+  "[json]": {
+    "editor.defaultFormatter": "vscode.json-language-features",
   },
 }
