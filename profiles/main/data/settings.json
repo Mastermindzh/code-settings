@@ -259,13 +259,17 @@
     "https://github.com/microsoft/vscode/wiki/*": true,
     "https://raw.githubusercontent.com": {
       "approveRequest": false,
-      "approveResponse": true,
+      "approveResponse": true
     },
     "https://github.com/mastermindzh/tidal-hifi/pull": true,
     "https://github.com/mastermindzh/tidal-hifi": true,
     "https://github.com/mastermindzh": true,
     "https://docs.rs": true,
     "https://github.com/mastermindzh/tidal-hifi/pull/1034": true,
+    "https://github.com": {
+      "approveRequest": false,
+      "approveResponse": true
+    }
   },
   "yaml.disableSchemaDetection": [
     "**/.github/workflows/*.yml",
